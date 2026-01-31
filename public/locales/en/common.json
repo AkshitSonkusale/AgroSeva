@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "crops": "My Crops",
+    "advisories": "Advisories",
+    "healthCheck": "Health Check",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "addCrop": "Add New Crop",
+    "generateAdvisories": "Generate Advisories",
+    "generating": "Generating...",
+    "todayWeather": "Today's Weather",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "rainfall": "Rainfall Today",
+    "windSpeed": "Wind Speed",
+    "recentAdvisories": "Recent Advisories",
+    "viewAll": "View All",
+    "activeRisks": "Active Risks & Alerts",
+    "growthProgress": "Growth Progress",
+    "expectedYield": "Expected Yield",
+    "sowingDate": "Sowing Date",
+    "landSize": "Land Size",
+    "active": "Active",
+    "planted": "Planted {{days}} days ago",
+    "loadingFarmData": "Loading your farm data...",
+    "addFirstCrop": "Add Your First Crop",
+    "demoData": "Demo Data",
+    "acres": "acres",
+    "quintals": "quintals"
+  },
+  "crops": {
+    "rice": "Rice",
+    "wheat": "Wheat",
+    "cotton": "Cotton",
+    "maize": "Maize",
+    "sugarcane": "Sugarcane",
+    "tomato": "Tomato"
+  },
+  "stages": {
+    "germination": "Germination",
+    "vegetative": "Vegetative",
+    "flowering": "Flowering",
+    "maturity": "Maturity",
+    "harvesting": "Harvesting"
+  },
+  "advisoryTypes": {
+    "irrigation": "Irrigation",
+    "fertilizer": "Fertilizer",
+    "pest": "Pest Control",
+    "disease": "Disease Management",
+    "weather": "Weather Alert",
+    "harvest": "Harvest"
+  },
+  "priority": {
+    "critical": "Critical",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "close": "Close"
+  }
+}

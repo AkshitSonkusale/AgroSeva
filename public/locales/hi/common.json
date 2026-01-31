@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "crops": "मेरी फसलें",
+    "advisories": "सलाह",
+    "healthCheck": "स्वास्थ्य जांच",
+    "profile": "प्रोफ़ाइल",
+    "logout": "लॉगआउट"
+  },
+  "dashboard": {
+    "welcome": "वापसी पर स्वागत है",
+    "addCrop": "नई फसल जोड़ें",
+    "generateAdvisories": "सलाह उत्पन्न करें",
+    "generating": "उत्पन्न हो रहा है...",
+    "todayWeather": "आज का मौसम",
+    "temperature": "तापमान",
+    "humidity": "आर्द्रता",
+    "rainfall": "आज की वर्षा",
+    "windSpeed": "हवा की गति",
+    "recentAdvisories": "हाल की सलाह",
+    "viewAll": "सभी देखें",
+    "activeRisks": "सक्रिय जोखिम और अलर्ट",
+    "growthProgress": "विकास प्रगति",
+    "expectedYield": "अपेक्षित उपज",
+    "sowingDate": "बुवाई की तारीख",
+    "landSize": "भूमि का आकार",
+    "active": "सक्रिय",
+    "planted": "{{days}} दिन पहले बोई गई",
+    "loadingFarmData": "आपका खेती डेटा लोड हो रहा है...",
+    "addFirstCrop": "अपनी पहली फसल जोड़ें",
+    "demoData": "डेमो डेटा",
+    "acres": "एकड़",
+    "quintals": "क्विंटल"
+  },
+  "crops": {
+    "rice": "धान",
+    "wheat": "गेहूं",
+    "cotton": "कपास",
+    "maize": "मक्का",
+    "sugarcane": "गन्ना",
+    "tomato": "टमाटर"
+  },
+  "stages": {
+    "germination": "अंकुरण",
+    "vegetative": "वनस्पति",
+    "flowering": "फूल आना",
+    "maturity": "परिपक्वता",
+    "harvesting": "कटाई"
+  },
+  "advisoryTypes": {
+    "irrigation": "सिंचाई",
+    "fertilizer": "उर्वरक",
+    "pest": "कीट नियंत्रण",
+    "disease": "रोग प्रबंधन",
+    "weather": "मौसम अलर्ट",
+    "harvest": "कटाई"
+  },
+  "priority": {
+    "critical": "गंभीर",
+    "high": "उच्च",
+    "medium": "मध्यम",
+    "low": "निम्न"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "success": "सफलता",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "add": "जोड़ें",
+    "search": "खोजें",
+    "filter": "फ़िल्टर",
+    "sort": "क्रमबद्ध करें",
+    "close": "बंद करें"
+  }
+}

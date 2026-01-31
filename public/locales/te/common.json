@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "dashboard": "డాష్‌బోర్డ్",
+    "crops": "నా పంటలు",
+    "advisories": "సలహాలు",
+    "healthCheck": "ఆరోగ్య తనిఖీ",
+    "profile": "ప్రొఫైల్",
+    "logout": "లాగ్అవుట్"
+  },
+  "dashboard": {
+    "welcome": "తిరిగి స్వాగతం",
+    "addCrop": "కొత్త పంట జోడించండి",
+    "generateAdvisories": "సలహాలను రూపొందించండి",
+    "generating": "రూపొందిస్తోంది...",
+    "todayWeather": "నేటి వాతావరణం",
+    "temperature": "ఉష్ణోగ్రత",
+    "humidity": "తేమ",
+    "rainfall": "నేటి వర్షపాతం",
+    "windSpeed": "గాలి వేగం",
+    "recentAdvisories": "ఇటీవలి సలహాలు",
+    "viewAll": "అన్నీ చూడండి",
+    "activeRisks": "క్రియాశీల ప్రమాదాలు & హెచ్చరికలు",
+    "growthProgress": "పెరుగుదల పురోగతి",
+    "expectedYield": "ఊహించిన దిగుబడి",
+    "sowingDate": "విత్తన తేదీ",
+    "landSize": "భూమి పరిమాణం",
+    "active": "క్రియాశీలం",
+    "planted": "{{days}} రోజుల క్రితం నాటారు",
+    "loadingFarmData": "మీ వ్యవసాయ డేటా లోడ్ అవుతోంది...",
+    "addFirstCrop": "మీ మొదటి పంటను జోడించండి",
+    "demoData": "డెమో డేటా",
+    "acres": "ఎకరాలు",
+    "quintals": "క్వింటాల్స్"
+  },
+  "crops": {
+    "rice": "వరి",
+    "wheat": "గోధుమలు",
+    "cotton": "పత్తి",
+    "maize": "మొక్కజొన్న",
+    "sugarcane": "చెరకు",
+    "tomato": "టమోటా"
+  },
+  "stages": {
+    "germination": "మొలకెత్తడం",
+    "vegetative": "వృక్షసంబంధమైన",
+    "flowering": "పుష్పించడం",
+    "maturity": "పరిపక్వత",
+    "harvesting": "కోత"
+  },
+  "advisoryTypes": {
+    "irrigation": "నీటిపారుదల",
+    "fertilizer": "ఎరువులు",
+    "pest": "తెగులు నియంత్రణ",
+    "disease": "వ్యాధి నిర్వహణ",
+    "weather": "వాతావరణ హెచ్చరిక",
+    "harvest": "కోత"
+  },
+  "priority": {
+    "critical": "క్లిష్టమైన",
+    "high": "అధిక",
+    "medium": "మధ్యస్థ",
+    "low": "తక్కువ"
+  },
+  "common": {
+    "loading": "లోడ్ అవుతోంది...",
+    "error": "లోపం",
+    "success": "విజయం",
+    "cancel": "రద్దు చేయండి",
+    "save": "సేవ్ చేయండి",
+    "delete": "తొలగించండి",
+    "edit": "సవరించండి",
+    "add": "జోడించండి",
+    "search": "వెతకండి",
+    "filter": "ఫిల్టర్",
+    "sort": "క్రమబద్ధీకరించండి",
+    "close": "మూసివేయండి"
+  }
+}
